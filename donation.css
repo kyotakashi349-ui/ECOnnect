@@ -1,0 +1,340 @@
+@font-face {
+    font-family: "the_natures";
+    src: url(../the_natures/The\ Natures.ttf) format("truetype");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 8px;
+    padding: 0 0 48px;
+    background:
+        linear-gradient(rgba(12, 38, 27, 0.18), rgba(12, 38, 27, 0.18)),
+        url(../images/imageee.png) center/cover fixed;
+    color: #17201b;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.main-page {
+    position: absolute;
+    top: -10%;
+    left: 50px;
+    transform: translateY(-50);
+    text-align: left;
+}
+
+.main-page h2 {
+    font-family: "the_natures", sans-serif;
+    font-size: 100px;
+    color: green;
+    -webkit-text-stroke: 0.1px white;
+    text-shadow: 0 0 20px #90eebf;
+}
+
+.main-page p {
+    font-family: "the_natures", sans-serif;
+    font-size: 25px;
+    color: #90eebf;
+    -webkit-text-stroke: 0.3px white;
+}
+
+.main-page hr {
+    width: 1250px;
+    position: absolute;
+    top: 65%;
+}
+
+.circle-buttons {
+    display: flex;
+    gap: 15px;
+    justify-content: flex-end;
+    width: 100%;
+}
+
+.circle {
+    width: 40px;
+    height: 40px;
+    border: 2px solid white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 20px;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.circle i {
+    display: block;
+    margin: 0;
+    padding: 0;
+    line-height: 1;
+    position: static;
+    transform: none;
+}
+
+.circle:hover {
+    color: #90eebf;
+    border-color: #90eebf;
+    box-shadow: 0 0 15px #90eebf;
+    transform: translateY(-5px);
+}
+
+.button-group {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    padding-right: 50px;
+    margin: 20px auto;
+}
+
+.btn-link{
+    display: inline-block;
+    padding: 16px 24px;
+    background-color: #d2f8d2;
+    color: black;
+    -webkit-text-stroke: 0.3px #90ee90;
+    text-decoration: none;
+    font-family: courier new, monospace;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 20px;
+    border: 2px solid black;
+    transition: background-color 0.3s ease
+}
+
+.btn-link:hover {
+    background-color: #ADD8E6;
+}
+
+.box {
+    box-sizing: border-box;
+    width: min(100% - 32px, 560px);
+    background-color: rgba(255, 255, 255, 0.95);
+    border: 1px solid rgba(218, 247, 231, 0.9);
+    border-radius: 22px;
+    box-shadow: 0 18px 48px rgba(10, 35, 26, 0.22);
+    padding: clamp(24px, 5vw, 42px);
+    margin: 290px auto 24px;
+}
+
+.eyebrow {
+    margin: 0 0 8px;
+    color: #1f8a5b;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.16em;
+    text-align: center;
+}
+
+.box h1 {
+    margin: 0;
+    color: #12372a;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(30px, 6vw, 40px);
+    line-height: 1.15;
+    text-align: center;
+}
+
+.donor-form {
+    display: grid;
+    gap: 10px;
+    text-align: left;
+}
+
+.donor-form label {
+    margin-top: 4px;
+    color: #24372d;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.donor-form label span {
+    color: #68736d;
+    font-weight: 400;
+}
+
+.donor-form input {
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 48px;
+    padding: 12px 14px;
+    border: 1px solid #cbd6cf;
+    border-radius: 10px;
+    background: #fff;
+    color: #17201b;
+    font: inherit;
+    transition: border-color 160ms ease, box-shadow 160ms ease;
+}
+
+.donor-form input:focus {
+    border-color: #1f8a5b;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(31, 138, 91, 0.14);
+}
+
+.donate-button {
+    min-height: 50px;
+    margin-top: 4px;
+    padding: 12px 18px;
+    border: 0;
+    border-radius: 10px;
+    background-color: #12372a;
+    color: white;
+    font: 700 15px "Segoe UI", Arial, sans-serif;
+    cursor: pointer;
+    transition: background-color 160ms ease, transform 160ms ease;
+}
+
+.donate-button:hover {
+    background-color: #1f8a5b;
+    transform: translateY(-1px);
+}
+
+.donate-button:disabled {
+    cursor: wait;
+    opacity: 0.65;
+}
+
+.payment-note,
+.form-status {
+    margin: 8px 0;
+    font-size: 13px;
+    line-height: 1.4;
+}
+
+.payment-note {
+    padding: 12px 14px;
+    border-left: 3px solid #1f8a5b;
+    border-radius: 6px;
+    background: #eff8f1;
+    color: #40574a;
+}
+
+.form-status {
+    min-height: 0;
+    color: #1f6845;
+    text-align: center;
+}
+
+@media (max-width: 800px) {
+    .main-page {
+        position: relative;
+        top: auto;
+        left: auto;
+        transform: none;
+    }
+
+    .main-page h2 {
+        font-size: clamp(48px, 12vw, 100px);
+        line-height: 1.1;
+    }
+
+    .main-page hr {
+        position: static;
+        width: 100%;
+        margin: 12px 0;
+    }
+
+    .main-page p {
+        font-size: clamp(18px, 5vw, 25px);
+    }
+}
+
+@media (max-width: 700px) {
+    .button-group {
+        justify-content: center;
+        padding: 0 12px;
+        gap: 12px;
+    }
+}
+
+.payment-panel {
+    margin: 14px 0 24px;
+    text-align: center;
+}
+
+.payment-panel h2 {
+    margin: 0 0 8px;
+    color: #1f8a5b;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 19px;
+    font-weight: 700;
+}
+
+.payment-panel p {
+    max-width: 430px;
+    margin: 0 auto;
+    color: #68736d;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.receipt {
+    box-sizing: border-box;
+    width: min(100% - 32px, 560px);
+    margin: 20px auto 0;
+    padding: clamp(22px, 4vw, 32px);
+    background-color: rgba(255, 255, 255, 0.96);
+    border: 1px solid #cfe7d7;
+    border-radius: 18px;
+    box-shadow: 0 14px 38px rgba(10, 35, 26, 0.18);
+    text-align: left;
+}
+
+.receipt h2 {
+    margin: 0 0 12px;
+    color: #12372a;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 26px;
+}
+
+.receipt-note {
+    color: #56665c;
+    line-height: 1.5;
+}
+
+.receipt dl {
+    margin: 0;
+}
+
+.receipt dl div {
+    display: grid;
+    grid-template-columns: minmax(120px, 0.7fr) 1fr;
+    gap: 12px;
+    padding: 10px 0;
+    border-bottom: 1px solid #e4ece7;
+}
+
+.receipt dl div:last-child {
+    border-bottom: 0;
+}
+
+.receipt dt {
+    color: #68736d;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.receipt dd {
+    margin: 0;
+    overflow-wrap: anywhere;
+    color: #17201b;
+    font-weight: 600;
+}
+
+@media (max-width: 600px) {
+    .receipt dl div {
+        grid-template-columns: 1fr;
+        gap: 4px;
+    }
+}

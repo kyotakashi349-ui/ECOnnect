@@ -1,0 +1,176 @@
+@font-face {
+    font-family: "the_natures";
+    src: url(../the_natures/The\ Natures.ttf) format("truetype");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 8px;
+    padding: 0;
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.38)),
+        url("https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1920&q=85");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    font-family: Arial, sans-serif;
+}
+
+.main-page {
+    position: absolute;
+    top: -10%;
+    left: 50px;
+    height: 375px;
+    transform: translateY(-50);
+    text-align: left;
+}
+
+.main-page h2 {
+    font-family: "the_natures", sans-serif;
+    font-size: 100px;
+    color: green;
+    -webkit-text-stroke: 0.1px white;
+    text-shadow: 0 0 20px #90eebf;
+}
+
+.main-page hr {
+    width: 1250px;
+    position: absolute;
+    top: 65%;
+}
+
+.main-page p {
+    font-family: "the_natures", sans-serif;
+    font-size: 25px;
+    color: #90eebf;
+    -webkit-text-stroke: 0.3px white;
+}
+
+.circle-buttons {
+    display: flex;
+    gap: 15px;
+    justify-content: flex-end;
+    width: 100%;
+}
+
+.circle {
+    width: 40px;
+    height: 40px;
+    border: 2px solid white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 20px;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.circle i {
+    display: block;
+    margin: 0;
+    padding: 0;
+    line-height: 1;
+    position: static;
+    transform: none;
+}
+
+.circle:hover {
+    color: #90eebf;
+    border-color: #90eebf;
+    box-shadow: 0 0 15px #90eebf;
+    transform: translateY(-5px);
+}
+
+.button-group {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    padding-right: 50px;
+    margin: 20px auto;
+}
+
+.btn-link {
+    display: inline-block;
+    padding: 16px 24px;
+    border: 2px solid black;
+    border-radius: 20px;
+    background-color: #d2f8d2;
+    color: black;
+    font-family: "Courier New", monospace;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+    -webkit-text-stroke: 0.3px #90ee90;
+    transition: background-color 0.3s ease;
+}
+
+.btn-link:hover {
+    background-color: #add8e6;
+}
+
+.purpose-content {
+    width: min(100%, 900px);
+    margin: calc(clamp(48px, 12vh, 120px) + 180px) auto 0;
+    padding: clamp(24px, 5vw, 48px);
+    border-radius: 12px;
+    background-color: rgba(255, 255, 255, 0.82);
+    text-align: center;
+}
+
+.purpose-content h1 {
+    margin: 0 0 16px;
+}
+
+.purpose-content p {
+    margin: 0;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+@media (max-width: 800px) {
+    .main-page {
+        position: relative;
+        top: auto;
+        left: auto;
+        height: auto;
+        transform: none;
+    }
+
+    .main-page h2 {
+        font-size: clamp(48px, 12vw, 100px);
+        line-height: 1.1;
+    }
+
+    .main-page hr {
+        position: static;
+        width: 100%;
+        margin: 12px 0;
+    }
+
+    .main-page p {
+        font-size: clamp(18px, 5vw, 25px);
+    }
+
+    .purpose-content {
+        margin-top: 220px;
+    }
+}
+
+@media (max-width: 700px) {
+    .button-group {
+        justify-content: center;
+        padding: 0 12px;
+        gap: 12px;
+    }
+}

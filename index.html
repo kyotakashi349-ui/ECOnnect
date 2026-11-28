@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Website</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="../login/login.css">
+</head>
+
+<body>
+<header>
+
+    <div class="main-page">
+        <h2>ECOnnect</h2>
+        <hr>
+        <p>Learn how to properly manage waste!</p>
+    </div>
+
+</header>
+
+    <div class="circle-buttons">
+
+        <a href="https://facebook.com" target="_self" rel="noopener noreferrer" class="circle">
+        <i class="fa-brands fa-facebook"></i>
+        </a>
+        <a href="https://instagram.com" target="_self" rel="noopener noreferrer" class="circle">
+        <i class="fa-brands fa-instagram"></i>
+        </a>
+        <a href="https://discord.com" target="_self" rel="noopener noreferrer" class="circle">
+        <i class="fa-brands fa-discord"></i>
+        </a>
+
+    </div>
+
+    <div class="button-group">
+
+        <div class="profile-menu" id="profile-menu" hidden>
+
+            <button class="profile-button" id="profile-button" type="button" aria-label="Open profile" aria-haspopup="true" aria-expanded="false">
+                <img class="profile-avatar-small" id="profile-avatar-small" src="../images/profile-placeholder.svg" alt="">
+            </button>
+
+            <div class="profile-dropdown" id="profile-dropdown" hidden>
+
+                <img class="profile-avatar-large" id="profile-avatar-large" src="../images/profile-placeholder.svg" alt="Profile picture">
+                
+                <p class="profile-heading">My Profile</p>
+                
+                <button class="change-photo-button" id="change-photo-button" type="button">Change profile picture</button>
+                
+                <input id="profile-picture-input" type="file" accept="image/png,image/jpeg,image/webp,image/gif" hidden>
+                
+                <p class="profile-picture-message" id="profile-picture-message" role="status" aria-live="polite"></p>
+                
+                <button class="logout-button" id="logout-button" type="button">Log Out</button>
+                
+            </div>
+        </div>
+
+        <a href="../index/index.html" target="_self" rel="noopener noreferrer" class="btn-link">Home</a>
+
+        <a href="../purpose/purpose.html" target="_self" rel="noopener noreferrer" class="btn-link">Purposes</a>
+
+        <a href="../feedback/feedback.html" target="_self" rel="noopener noreferrer" class="btn-link">Feedbacks</a>
+
+        <a href="../support us/donations.html" target="_self" rel="noopener noreferrer" class="btn-link">Support Us</a>
+
+    </div>
+
+    <main class="home-content">
+        <section class="home-hero" aria-labelledby="home-title">
+            <h1 id="home-title">Welcome to ECOnnect</h1>
+            <p class="home-tagline">A cleaner planet starts with you.</p>
+            <p>Learn how to properly manage waste, practice recycling, and keep our environment clean. Small actions can make a big difference!</p>
+        </section>
+
+        <hr class="content-divider">
+
+        <section class="home-section" aria-labelledby="waste-management-title">
+            <h2 id="waste-management-title">What Is Proper Waste Management?</h2>
+            <p>Waste management is the proper way of collecting, separating, recycling, and disposing of waste to keep our surroundings clean and safe.</p>
+        </section>
+
+        <section class="home-section" aria-labelledby="segregate-title">
+            <h2 id="segregate-title">Learn How to Segregate Waste</h2>
+            <div class="waste-list">
+                <article class="waste-type">
+                    <div class="waste-type-icon biodegradable" aria-hidden="true"><i class="fa-solid fa-leaf"></i></div>
+                    <div>
+                        <h3>1. Biodegradable Waste</h3>
+                        <p>Waste that naturally decomposes.</p>
+                        <p><strong>Examples:</strong> Food scraps, leaves, fruit peels.</p>
+                    </div>
+                </article>
+                <article class="waste-type">
+                    <div class="waste-type-icon recyclable" aria-hidden="true"><i class="fa-solid fa-recycle"></i></div>
+                    <div>
+                        <h3>2. Recyclable Waste</h3>
+                        <p>Materials that can be reused or recycled.</p>
+                        <p><strong>Examples:</strong> Paper, cardboard, plastic bottles, cans.</p>
+                    </div>
+                </article>
+                <article class="waste-type">
+                    <div class="waste-type-icon residual" aria-hidden="true"><i class="fa-solid fa-trash-can"></i></div>
+                    <div>
+                        <h3>3. Residual Waste</h3>
+                        <p>Waste that cannot easily be recycled or composted.</p>
+                        <p><strong>Examples:</strong> Used sachets, contaminated wrappers.</p>
+                    </div>
+                </article>
+                <article class="waste-type">
+                    <div class="waste-type-icon hazardous" aria-hidden="true"><i class="fa-solid fa-triangle-exclamation"></i></div>
+                    <div>
+                        <h3>4. Hazardous Waste</h3>
+                        <p>Waste that may harm people or the environment.</p>
+                        <p><strong>Examples:</strong> Batteries, chemicals, certain electronic waste.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="home-section" aria-labelledby="waste-tips-title">
+            <h2 id="waste-tips-title">5 Ways to Manage Waste Properly</h2>
+            <ol class="waste-tips">
+                <li><strong>Segregate your trash.</strong> Separate waste according to its type.</li>
+                <li><strong>Reduce plastic use.</strong> Bring reusable bags and bottles.</li>
+                <li><strong>Reuse materials.</strong> Find new uses for old items.</li>
+                <li><strong>Recycle properly.</strong> Send recyclable materials to appropriate facilities.</li>
+                <li><strong>Dispose responsibly.</strong> Never throw garbage anywhere.</li>
+            </ol>
+        </section>
+
+        <section class="home-section" aria-labelledby="importance-title">
+            <h2 id="importance-title">Why Is Waste Management Important?</h2>
+            <ul class="importance-list">
+                <li>Prevents pollution.</li>
+                <li>Keeps communities clean.</li>
+                <li>Protects human health.</li>
+                <li>Helps conserve natural resources.</li>
+                <li>Protects animals and wildlife.</li>
+            </ul>
+        </section>
+
+        <section class="what-we-do" aria-labelledby="what-we-do-title">
+            <h2 id="what-we-do-title"><i class="fa-solid fa-seedling" aria-hidden="true"></i> What We Do</h2>
+            <div class="what-we-do-list">
+                <article class="what-we-do-item">
+                    <img class="what-we-do-image cleanup" src="../images/6121.jpg" alt="A student sweeping the school floor">
+                    <div>
+                        <h3>School Clean-Up Activities</h3>
+                        <p>We conduct clean-up activities around our school to help maintain cleanliness and encourage students to care for their surroundings.</p>
+                    </div>
+                </article>
+                <article class="what-we-do-item">
+                    <img class="what-we-do-image awareness" src="../images/6122.png" alt="Biodegradable and recyclable waste bins">
+                    <div>
+                        <h3>Waste Segregation Awareness</h3>
+                        <p>We promote proper waste segregation by teaching students how to separate biodegradable, recyclable, residual, and hazardous waste.</p>
+                    </div>
+                </article>
+                <article class="what-we-do-item">
+                    <div class="what-we-do-image recycling" aria-hidden="true"><i class="fa-solid fa-arrows-rotate"></i></div>
+                    <div>
+                        <h3>Promoting Recycling</h3>
+                        <p>We encourage everyone to reuse materials and recycle whenever possible to reduce waste in our school.</p>
+                    </div>
+                </article>
+                <article class="what-we-do-item">
+                    <div class="what-we-do-image cleanliness" aria-hidden="true"><i class="fa-solid fa-broom"></i></div>
+                    <div>
+                        <h3>Supporting School Cleanliness</h3>
+                        <p>Through our support program, we aim to help provide cleaning materials and encourage a cleaner, healthier school environment.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="change-callout" aria-labelledby="change-title">
+            <h2 id="change-title">Be Part of the Change!</h2>
+            <p>Every piece of waste matters. Start practicing proper waste management today and encourage others to do the same.</p>
+            <p><strong>Reduce. Reuse. Recycle.</strong></p>
+        </section>
+    </main>
+
+    <div class="auth-overlay" id="auth-overlay" aria-modal="true" role="dialog" aria-labelledby="signup-title">
+        <div class="auth-card">
+            <section class="auth-step" id="signup-step">
+                <header class="auth-header">
+                    <a class="brand" href="#" aria-label="ECOnnect">ECOnnect</a>
+                    <h1 id="signup-title">Create your account</h1>
+                    <p>Join ECOnnect and learn to manage waste responsibly.</p>
+                </header>
+                <form class="auth-form" id="signup-form">
+                    <div class="field">
+                        <label for="signup-username">Username</label>
+                        <input id="signup-username" name="username" type="text" autocomplete="username" minlength="3" placeholder="Choose a username" required>
+                    </div>
+                    <div class="field">
+                        <label for="signup-password">Password</label>
+                        <div class="password-wrap">
+                            <input id="signup-password" name="password" type="password" autocomplete="new-password" minlength="6" placeholder="At least 6 characters" required>
+                            <button class="toggle-password" type="button" data-target="signup-password" aria-label="Show password">Show</button>
+                        </div>
+                    </div>
+                    <div class="field">
+                        <label for="signup-confirm">Confirm password</label>
+                        <div class="password-wrap">
+                            <input id="signup-confirm" name="confirm" type="password" autocomplete="new-password" minlength="6" placeholder="Repeat your password" required>
+                            <button class="toggle-password" type="button" data-target="signup-confirm" aria-label="Show password">Show</button>
+                        </div>
+                    </div>
+                    <button class="primary-button" type="submit">Create Account</button>
+                    <p class="form-message" id="signup-message" role="alert" aria-live="polite"></p>
+                </form>
+            </section>
+
+            <section class="auth-step" id="login-step" hidden>
+                <header class="auth-header">
+                    <a class="brand" href="#" aria-label="ECOnnect">ECOnnect</a>
+                    <h1 id="login-title">Welcome back</h1>
+                    <p>Your account is ready. Log in to continue.</p>
+                </header>
+                <form class="auth-form" id="login-form">
+                    <div class="field">
+                        <label for="login-username">Username</label>
+                        <input id="login-username" name="username" type="text" autocomplete="username" placeholder="Enter your username" required>
+                    </div>
+                    <div class="field">
+                        <label for="login-password">Password</label>
+                        <div class="password-wrap">
+                            <input id="login-password" name="password" type="password" autocomplete="current-password" placeholder="Enter your password" required>
+                            <button class="toggle-password" type="button" data-target="login-password" aria-label="Show password">Show</button>
+                        </div>
+                    </div>
+                    <button class="primary-button" type="submit">Log In</button>
+                    <p class="form-message" id="login-message" role="alert" aria-live="polite"></p>
+                    <p class="auth-switch">Don't have an account? <a href="#" id="show-signup">Create one</a></p>
+                </form>
+            </section>
+        </div>
+    </div>
+
+    <script src="../signup/script.js"></script>
+    <script src="../login/script.js"></script>
+
+
+</body>
+</html>

@@ -1,0 +1,46 @@
+body {
+    background: url("forest.jpg") center/cover fixed;
+    font-family: Arial;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    backdrop-filter: blur(8px);
+    background: rgba(0, 0, 0, 0.3);
+}
+
+.signup-box {
+    position: relative;
+    background: #eaffea;
+    padding: 30px;
+    width: 300px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.signup-box input {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+}
+
+.signup-box button {
+    width: 100%;
+    padding: 12px;
+    background: #16a765;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.signup-box a {
+    color: #16864c;
+}
